@@ -1,0 +1,386 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TSARA TOLE EUROPÉENNE | Fournisseur de tôles</title>
+<style>
+:root {
+  --red:#c90019;
+  --dark:#171717;
+  --light:#f5f5f5;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;color:var(--dark);background:#fff}
+header{
+ background:#171717;color:white;padding:18px 7%;
+ display:flex;justify-content:space-between;align-items:center;
+ flex-wrap:wrap;gap:15px
+}
+.logo{font-size:23px;font-weight:900}
+.logo span{color:#ed172f}
+nav a{color:white;text-decoration:none;margin:0 9px;font-size:14px}
+.hero{
+ background:linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.35)),
+ url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=85');
+ background-size:cover;background-position:center;
+ color:white;padding:100px 7%;min-height:420px
+}
+.hero h1{font-size:clamp(32px,5vw,55px);max-width:700px}
+.hero h1 span{color:#ff3047}
+.hero p{margin:20px 0;max-width:580px;line-height:1.8}
+.btn{
+ display:inline-block;background:var(--red);color:white;
+ padding:14px 23px;border-radius:5px;text-decoration:none;
+ font-weight:bold;border:0;cursor:pointer
+}
+.btn:hover{background:#970014}
+section{padding:65px 7%}
+.section-title{text-align:center;margin-bottom:35px}
+.section-title h2{font-size:30px}
+.section-title h2 span{color:var(--red)}
+.section-title p{color:#777;margin-top:10px}
+.info{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+ gap:18px;margin-top:30px
+}
+.info div{padding:25px;background:#f5f5f5;border-left:4px solid var(--red)}
+.info h3{margin-bottom:10px}
+.products{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:22px
+}
+.product{
+ border:1px solid #eee;border-radius:9px;overflow:hidden;
+ box-shadow:0 4px 15px #0000000c;background:white
+}
+.product img{width:100%;height:190px;object-fit:cover}
+.product-content{padding:20px}
+.product h3{margin-bottom:10px}
+.product p{font-size:14px;color:#666;line-height:1.7}
+.product strong{display:block;color:var(--red);margin-top:12px}
+.prices{background:#f5f5f5}
+.price-table{width:100%;border-collapse:collapse;background:white}
+.price-table th,.price-table td{
+ padding:13px;text-align:left;border-bottom:1px solid #eee
+}
+.price-table th{background:#191919;color:white}
+.price-table tr:nth-child(even){background:#fafafa}
+.calculator{
+ max-width:750px;margin:auto;background:#171717;color:white;
+ padding:30px;border-radius:12px
+}
+.calculator h3{font-size:24px;margin-bottom:22px}
+.fields{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+ gap:18px
+}
+.fields label{display:block;font-size:14px;margin-bottom:8px}
+.fields input,.fields select{
+ width:100%;padding:13px;border-radius:5px;
+ border:1px solid #ccc;font-size:16px
+}
+.result{
+ background:white;color:#171717;padding:22px;
+ border-radius:7px;margin-top:22px;line-height:2
+}
+.result b{color:var(--red)}
+.note{font-size:12px;color:#bbb;margin-top:12px}
+.contact{background:#171717;color:white;text-align:center}
+.contact p{line-height:2;margin:15px 0}
+.contact a{color:white}
+footer{background:#0c0c0c;color:#aaa;text-align:center;padding:25px;font-size:13px}
+@media(max-width:600px){
+ header{justify-content:center;text-align:center}
+ nav{line-height:2}
+ .hero{padding:75px 6%}
+ section{padding:50px 5%}
+ .price-table{font-size:13px}
+ .price-table th,.price-table td{padding:9px 6px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">TSARA TOLE <span>EUROPÉENNE</span></div>
+ <nav>
+  <a href="#accueil">Accueil</a>
+  <a href="#catalogue">Catalogue</a>
+  <a href="#prix">Prix</a>
+  <a href="#calcul">Calculatrice</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</header>
+
+<div class="hero" id="accueil">
+ <h1>LA QUALITÉ EUROPÉENNE POUR VOTRE <span>TOITURE</span></h1>
+ <p>
+ TSARA TOLE EUROPÉENNE vous propose des tôles de qualité,
+ résistantes et adaptées à vos projets de construction.
+ Découvrez nos produits et demandez votre devis.
+ </p>
+ <a href="#catalogue" class="btn">DÉCOUVRIR NOS PRODUITS</a>
+</div>
+
+<section>
+ <div class="section-title">
+  <h2>Pourquoi choisir <span>TSARA TOLE ?</span></h2>
+  <p>Votre partenaire pour des solutions de toiture de qualité.</p>
+ </div>
+ <div class="info">
+  <div><h3>Qualité</h3><p>Des matériaux adaptés à vos projets.</p></div>
+  <div><h3>Sur mesure</h3><p>Fabrication selon les dimensions souhaitées.</p></div>
+  <div><h3>Prix compétitifs</h3><p>Plusieurs épaisseurs et gammes disponibles.</p></div>
+  <div><h3>Service client</h3><p>Une équipe à votre écoute pour vos commandes.</p></div>
+ </div>
+</section>
+
+<section id="catalogue">
+ <div class="section-title">
+  <h2>NOTRE <span>CATALOGUE</span></h2>
+  <p>Découvrez nos différentes solutions de couverture.</p>
+ </div>
+
+ <div class="products">
+  <div class="product">
+   <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=85" alt="Tôle ondulée et toiture">
+   <div class="product-content">
+    <h3>Tôle ondulée</h3>
+    <p>Solution classique pour vos constructions et couvertures.</p>
+    <strong>Sur commande</strong>
+   </div>
+  </div>
+
+  <div class="product">
+   <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=800&q=85" alt="Toiture métallique">
+   <div class="product-content">
+    <h3>Galvabac</h3>
+    <p>Tôle nervurée pour les bâtiments, hangars et grandes surfaces.</p>
+    <strong>À partir de 14 000 Ar</strong>
+   </div>
+  </div>
+
+  <div class="product">
+   <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=800&q=85" alt="Toiture de maison">
+   <div class="product-content">
+    <h3>Aluzinc – Aluminium</h3>
+    <p>Des solutions métalliques disponibles sur mesure.</p>
+    <strong>À partir de 12 000 Ar</strong>
+   </div>
+  </div>
+
+  <div class="product">
+   <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=85" alt="Maison avec couverture">
+   <div class="product-content">
+    <h3>Tôle transparente</h3>
+    <p>Pour apporter de la lumière naturelle à vos espaces.</p>
+    <strong>27 000 Ar / mètre</strong>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="prices" id="prix">
+ <div class="section-title">
+  <h2>NOS <span>TARIFS</span></h2>
+  <p>Prix indiqués en Ariary (Ar).</p>
+ </div>
+
+ <h3>Galvabac en couleur – Sur mesure</h3>
+ <br>
+ <table class="price-table">
+  <tr><th>Épaisseur</th><th>Prix</th></tr>
+  <tr><td>0,20</td><td>14 000 Ar</td></tr>
+  <tr><td>0,25</td><td>16 500 Ar</td></tr>
+  <tr><td>0,30</td><td>18 400 Ar</td></tr>
+  <tr><td>0,35</td><td>24 000 Ar</td></tr>
+  <tr><td>0,40</td><td>26 500 Ar</td></tr>
+  <tr><td>0,50</td><td>31 000 Ar</td></tr>
+  <tr><td>0,60</td><td>40 000 Ar</td></tr>
+ </table>
+
+ <br><br>
+ <h3>Aluzinc – Aluminium sur mesure</h3>
+ <br>
+ <table class="price-table">
+  <tr><th>Épaisseur</th><th>Prix</th></tr>
+  <tr><td>0,18</td><td>12 000 Ar</td></tr>
+  <tr><td>0,20</td><td>12 800 Ar</td></tr>
+  <tr><td>0,25</td><td>16 000 Ar</td></tr>
+  <tr><td>0,30</td><td>18 000 Ar</td></tr>
+  <tr><td>0,40</td><td>26 000 Ar</td></tr>
+ </table>
+
+ <br><br>
+ <div class="info">
+  <div><h3>Tôle transparente</h3><p>27 000 Ar / mètre</p><p>Longueurs : 2 m, 2,50 m et 3 m.</p></div>
+  <div><h3>Option tuile</h3><p>Supplément de 5 000 Ar / mètre.</p></div>
+  <div><h3>Accessoires</h3><p>500 Ar / pièce.</p></div>
+ </div>
+ <p style="margin-top:18px;color:#666;font-size:13px">
+ Largeur standard : 0,90 m pour les tôles. Prix à confirmer selon la commande.
+ </p>
+</section>
+
+<section id="calcul">
+ <div class="section-title">
+  <h2>CALCULATRICE <span>DE DEVIS</span></h2>
+  <p>Estimez le coût de votre commande en quelques secondes.</p>
+ </div>
+
+ <div class="calculator">
+  <h3>Calculer mon devis</h3>
+  <div class="fields">
+   <div>
+    <label>Type de tôle</label>
+    <select id="type" onchange="updateOptions()">
+     <option value="galva">Galvabac couleur</option>
+     <option value="aluzinc">Aluzinc – Aluminium</option>
+     <option value="transparent">Tôle transparente</option>
+    </select>
+   </div>
+   <div>
+    <label>Épaisseur</label>
+    <select id="epaisseur"></select>
+   </div>
+   <div>
+    <label>Largeur de la toiture (m)</label>
+    <input id="largeur" type="number" min="0.1" step="0.1" placeholder="Ex : 9">
+   </div>
+   <div>
+    <label>Longueur de la toiture (m)</label>
+    <input id="longueur" type="number" min="0.1" step="0.1" placeholder="Ex : 6">
+   </div>
+   <div>
+    <label>Option tuile</label>
+    <select id="tuile">
+     <option value="non">Non</option>
+     <option value="oui">Oui (+5 000 Ar/m)</option>
+    </select>
+   </div>
+   <div>
+    <label>Accessoires (quantité)</label>
+    <input id="accessoires" type="number" min="0" value="0">
+   </div>
+  </div>
+  <br>
+  <button class="btn" onclick="calculer()">CALCULER MON DEVIS</button>
+  <div class="result" id="resultat">
+   Remplissez les dimensions de votre toiture pour obtenir une estimation.
+  </div>
+  <p class="note">Calcul indicatif. La largeur standard retenue est de 0,90 m. Les dimensions et prix définitifs sont à confirmer avant commande.</p>
+ </div>
+</section>
+
+<section id="contact" class="contact">
+ <div class="section-title">
+  <h2>CONTACTEZ <span style="color:#ff3047">NOTRE ÉQUIPE</span></h2>
+  <p style="color:#ddd">Nous sommes à votre disposition pour vos commandes et demandes de devis.</p>
+ </div>
+ <p>
+  Téléphone : <a href="tel:+261385574790">+261 38 55 747 90</a><br>
+  Contact : <a href="tel:+261337535347">033 75 353 47</a><br>
+  Email : <a href="mailto:andriantsoaezekia81@gmail.com">andriantsoaezekia81@gmail.com</a>
+ </p>
+ <br>
+ <a class="btn" href="https://wa.me/261385574790" target="_blank">COMMANDER SUR WHATSAPP</a>
+ <br><br>
+ <a class="btn" href="https://www.facebook.com/profile.php?id=61550310069862" target="_blank">NOTRE PAGE FACEBOOK</a>
+</section>
+
+<footer>
+ TSARA TOLE EUROPÉENNE © 2026<br>
+ Qualité – Fiabilité – Satisfaction client
+</footer>
+
+<script>
+const prix = {
+ galva:{
+  "0,20":14000,"0,25":16500,"0,30":18400,
+  "0,35":24000,"0,40":26500,"0,50":31000,"0,60":40000
+ },
+ aluzinc:{
+  "0,18":12000,"0,20":12800,"0,25":16000,
+  "0,30":18000,"0,40":26000
+ },
+ transparent:{"Standard":27000}
+};
+
+function updateOptions(){
+ const type=document.getElementById("type").value;
+ const select=document.getElementById("epaisseur");
+ select.innerHTML="";
+ Object.keys(prix[type]).forEach(e=>{
+  const option=document.createElement("option");
+  option.value=e;
+  option.textContent=e;
+  select.appendChild(option);
+ });
+}
+updateOptions();
+
+function calculer(){
+ const type=document.getElementById("type").value;
+ const ep=document.getElementById("epaisseur").value;
+ const largeur=parseFloat(document.getElementById("largeur").value);
+ const longueur=parseFloat(document.getElementById("longueur").value);
+ const tuile=document.getElementById("tuile").value;
+ const accessoires=parseInt(document.getElementById("accessoires").value)||0;
+ const result=document.getElementById("resultat");
+
+ if(!largeur || !longueur || largeur<=0 || longueur<=0){
+  result.innerHTML="Veuillez saisir des dimensions valides.";
+  return;
+ }
+
+ const largeurTole=0.90;
+ const nombre=Math.ceil(largeur/largeurTole);
+ const prixMetre=prix[type][ep];
+ const supplement=tuile==="oui"?5000:0;
+ const coutTole=nombre*longueur*(prixMetre+supplement);
+ const coutAccessoires=accessoires*500;
+ const total=coutTole+coutAccessoires;
+
+ const format=n=>n.toLocaleString("fr-FR")+" Ar";
+
+ result.innerHTML=`
+  <h3>Votre estimation</h3>
+  Type : ${type.toUpperCase()}<br>
+  Largeur standard : 0,90 m<br>
+  Nombre de tôles : <b>${nombre}</b><br>
+  Longueur de chaque tôle : ${longueur} m<br>
+  Surface approximative : ${(largeur*longueur).toFixed(2)} m²<br>
+  Prix par mètre : ${format(prixMetre)}<br>
+  Option tuile : ${format(supplement)} / mètre<br>
+  Coût des tôles : ${format(coutTole)}<br>
+  Accessoires : ${format(coutAccessoires)}<br>
+  <hr>
+  <h2>TOTAL : <b>${format(total)}</b></h2>
+  <button class="btn" onclick="commander()">ENVOYER MON DEVIS SUR WHATSAPP</button>
+ `;
+ window.devis={
+  type:type,ep:ep,nombre:nombre,longueur:longueur,
+  largeur:largeur,total:total,accessoires:accessoires
+ };
+}
+
+function commander(){
+ if(!window.devis)return;
+ const d=window.devis;
+ const msg=`Bonjour TSARA TOLE EUROPÉENNE.
+Je souhaite demander un devis :
+Type : ${d.type}
+Épaisseur : ${d.ep}
+Largeur toiture : ${d.largeur} m
+Nombre de tôles : ${d.nombre}
+Longueur : ${d.longueur} m
+Accessoires : ${d.accessoires}
+Estimation : ${d.total.toLocaleString("fr-FR")} Ar.
+Merci de me contacter.`;
+ window.open("https://wa.me/261385574790?text="+encodeURIComponent(msg),"_blank");
+}
+</script>
+</body>
+</html>
