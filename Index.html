@@ -1,0 +1,358 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TSARA TOLE EUROPÉENNE</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;color:#202536;background:#fff}
+:root{--red:#d00020;--dark:#101a2c}
+header{background:#101a2c;color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:22px;font-weight:900}
+.logo span{color:#ff3048}
+nav{display:flex;gap:15px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:13px}
+.hero{padding:85px 7%;color:white;background:linear-gradient(90deg,#101a2ceF,#101a2c66),url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85') center/cover}
+.hero h1{font-size:clamp(32px,5vw,54px);max-width:650px}
+.hero span{color:#ff3048}
+.hero p{line-height:1.8;margin:20px 0;max-width:600px}
+.btn{display:inline-block;background:var(--red);color:white;padding:13px 20px;border:0;border-radius:5px;text-decoration:none;font-weight:bold;cursor:pointer}
+section{padding:55px 6%}
+.heading{text-align:center;margin-bottom:30px}
+.heading h2{font-size:29px}
+.heading span{color:var(--red)}
+.heading p{color:#777;margin-top:10px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.product{border:1px solid #eee;border-radius:9px;overflow:hidden;box-shadow:0 3px 14px #0001}
+.product img{width:100%;height:200px;object-fit:cover}
+.product div{padding:17px}
+.product h3{color:var(--red);margin-bottom:8px}
+.product p{font-size:14px;line-height:1.6;color:#666}
+.prices{background:#f4f5f7}
+.pricebox{background:white;padding:18px;margin-bottom:20px;border-radius:8px}
+.pricebox h3{background:var(--dark);color:white;padding:12px;margin:-18px -18px 12px}
+table{width:100%;border-collapse:collapse}
+td,th{padding:11px;text-align:left;border-bottom:1px solid #eee}
+th{background:#f4f4f4}
+.standard{background:var(--red);color:white;padding:14px;text-align:center;font-weight:bold;border-radius:5px}
+.calculator{max-width:650px;margin:auto;background:var(--dark);color:white;padding:25px;border-radius:12px}
+.calculator h3{font-size:23px;margin-bottom:20px}
+.field{margin-bottom:16px}
+.field label{display:block;margin-bottom:8px;font-size:14px;font-weight:bold}
+.field input,.field select{width:100%;padding:14px;border:1px solid #ddd;border-radius:6px;font-size:16px;background:white;color:#222}
+.field small{color:#bbb;display:block;margin-top:5px}
+.result{background:white;color:#202536;padding:20px;border-radius:8px;margin-top:20px;line-height:2}
+.result h2{color:var(--red);margin:8px 0}
+.result .line{border-bottom:1px solid #eee;padding:5px 0}
+.result .btn{width:100%;margin-top:15px}
+.hidden{display:none}
+.contact{background:var(--red);color:white;text-align:center}
+.contact h2{color:white}
+.contact p{line-height:2;margin:20px 0}
+.contact a{color:white}
+footer{background:#101a2c;color:white;text-align:center;padding:25px;line-height:2}
+@media(max-width:600px){
+ header{justify-content:center}
+ nav{justify-content:center}
+ section{padding:40px 5%}
+ .calculator{padding:18px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">TSARA TOLE <span>EUROPÉENNE</span></div>
+ <nav>
+  <a href="#accueil">Accueil</a>
+  <a href="#catalogue">Catalogue</a>
+  <a href="#prix">Prix</a>
+  <a href="#calcul">Devis</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</header>
+
+<div class="hero" id="accueil">
+ <h1>VOTRE TOITURE, NOTRE <span>QUALITÉ</span></h1>
+ <p>Découvrez nos tôles ondulées, Galvabac, Aluzinc et tôles transparentes. Des solutions adaptées à vos projets de construction.</p>
+ <a href="#catalogue" class="btn">DÉCOUVRIR NOS PRODUITS</a>
+</div>
+
+<section id="catalogue">
+ <div class="heading">
+  <h2>NOTRE <span>CATALOGUE</span></h2>
+  <p>Nos différentes gammes de tôles.</p>
+ </div>
+ <div class="products">
+  <div class="product">
+   <img src="https://acdn-us.mitiendanube.com/stores/002/199/725/products/chapa-canaleta-galvanizada-fdeb29ec8b508ea1b617272022529897-1024-1024.webp" alt="Tôle ondulée">
+   <div><h3>TÔLE ONDULÉE</h3><p>Tôle métallique avec profil ondulé classique.</p></div>
+  </div>
+  <div class="product">
+   <img src="https://t74920.vteximg.com.br/arquivos/ids/164468-900-900/Telha-Trapezoidal-GR-25---GRG-25.jpg?v=637751897718430000" alt="Galvabac nervuré">
+   <div><h3>GALVABAC</h3><p>Profil nervuré pour grandes toitures et hangars.</p></div>
+  </div>
+  <div class="product">
+   <img src="https://i.ebayimg.com/images/g/V0wAAOSwH21fV2zQ/s-l1200.jpg" alt="Aluzinc">
+   <div><h3>ALUZINC – ALUMINIUM</h3><p>Tôle métallique disponible en plusieurs épaisseurs.</p></div>
+  </div>
+  <div class="product">
+   <img src="https://media.screwfix.com/is/image/ae235/683CY_P" alt="Tôle transparente">
+   <div><h3>TÔLE TRANSPARENTE</h3><p>Profil translucide pour laisser entrer la lumière.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="prices" id="prix">
+ <div class="heading">
+  <h2>NOS <span>PRIX</span></h2>
+  <p>Tarifs en Ariary.</p>
+ </div>
+ <div class="pricebox">
+  <h3>GALVABAC EN COULEUR</h3>
+  <table>
+   <tr><th>Épaisseur</th><th>Prix / mètre</th></tr>
+   <tr><td>0,20</td><td>14 000 Ar</td></tr>
+   <tr><td>0,25</td><td>16 500 Ar</td></tr>
+   <tr><td>0,30</td><td>18 400 Ar</td></tr>
+   <tr><td>0,35</td><td>24 000 Ar</td></tr>
+   <tr><td>0,40</td><td>26 500 Ar</td></tr>
+   <tr><td>0,50</td><td>31 000 Ar</td></tr>
+   <tr><td>0,60</td><td>40 000 Ar</td></tr>
+  </table>
+ </div>
+ <div class="pricebox">
+  <h3>ALUZINC – ALUMINIUM</h3>
+  <table>
+   <tr><th>Épaisseur</th><th>Prix / mètre</th></tr>
+   <tr><td>0,18</td><td>12 000 Ar</td></tr>
+   <tr><td>0,20</td><td>12 800 Ar</td></tr>
+   <tr><td>0,25</td><td>16 000 Ar</td></tr>
+   <tr><td>0,30</td><td>18 000 Ar</td></tr>
+   <tr><td>0,40</td><td>26 000 Ar</td></tr>
+  </table>
+ </div>
+ <div class="pricebox">
+  <h3>AUTRES PRODUITS</h3>
+  <p>Tôle transparente : <b>27 000 Ar / mètre</b></p>
+  <p>Longueurs transparentes : 2 m, 2,50 m, 3 m.</p>
+  <p>Option tuile : <b>+5 000 Ar / mètre</b></p>
+  <p>Accessoires : <b>500 Ar / pièce</b></p>
+ </div>
+ <div class="standard">LARGEUR FIXE : 0,90 M POUR LES TÔLES</div>
+</section>
+
+<section id="calcul">
+ <div class="heading">
+  <h2>CALCULATRICE <span>DE DEVIS</span></h2>
+  <p>Calculez votre commande en quelques clics.</p>
+ </div>
+
+ <div class="calculator">
+  <h3>Mon devis de tôles</h3>
+
+  <div class="field">
+   <label>1. Choisir le type de tôle</label>
+   <select id="type" onchange="changerType()">
+    <option value="galva">Galvabac en couleur</option>
+    <option value="aluzinc">Aluzinc – Aluminium</option>
+    <option value="transparent">Tôle transparente</option>
+   </select>
+  </div>
+
+  <div class="field" id="epaisseurBox">
+   <label>2. Choisir l'épaisseur</label>
+   <select id="epaisseur"></select>
+  </div>
+
+  <div class="field">
+   <label>3. Longueur de chaque tôle (mètre)</label>
+   <select id="longueur" class="hidden">
+    <option value="2">2 mètres</option>
+    <option value="2.5">2,50 mètres</option>
+    <option value="3">3 mètres</option>
+   </select>
+   <input id="longueurLibre" type="number" min="0.1" step="0.1" placeholder="Exemple : 3">
+   <small>Pour la transparente, les longueurs disponibles sont 2 m, 2,50 m et 3 m.</small>
+  </div>
+
+  <div class="field">
+   <label>4. Nombre de tôles souhaité</label>
+   <input id="quantite" type="number" min="1" step="1" value="1">
+  </div>
+
+  <div class="field">
+   <label>5. Option tuile ?</label>
+   <select id="tuile">
+    <option value="non">Non</option>
+    <option value="oui">Oui (+5 000 Ar / mètre)</option>
+   </select>
+  </div>
+
+  <div class="field">
+   <label>6. Nombre d'accessoires</label>
+   <input id="accessoires" type="number" min="0" step="1" value="0">
+  </div>
+
+  <button class="btn" style="width:100%" onclick="calculer()">CALCULER MON DEVIS</button>
+
+  <div id="resultat" class="result">
+   Votre devis apparaîtra ici après le calcul.
+  </div>
+ </div>
+</section>
+
+<section id="contact" class="contact">
+ <div class="heading">
+  <h2>CONTACTEZ-NOUS</h2>
+  <p style="color:white">Pour toute commande, contactez-nous.</p>
+ </div>
+ <p>
+  Téléphone : +261 38 55 747 90<br>
+  Contact : 033 75 353 47<br>
+  Email : andriantsoaezekia81@gmail.com
+ </p>
+ <a class="btn" href="https://wa.me/261385574790" target="_blank">WHATSAPP</a>
+ <a class="btn" href="https://www.facebook.com/profile.php?id=61550310069862" target="_blank">FACEBOOK</a>
+ <p><a href="mailto:andriantsoaezekia81@gmail.com">Nous écrire par email</a></p>
+</section>
+
+<footer>
+ <h3>TSARA TOLE EUROPÉENNE</h3>
+ Qualité – Fiabilité – Satisfaction client<br>
+ © 2026 Tous droits réservés
+</footer>
+
+<script>
+const tarifs={
+ galva:{
+  "0,20":14000,
+  "0,25":16500,
+  "0,30":18400,
+  "0,35":24000,
+  "0,40":26500,
+  "0,50":31000,
+  "0,60":40000
+ },
+ aluzinc:{
+  "0,18":12000,
+  "0,20":12800,
+  "0,25":16000,
+  "0,30":18000,
+  "0,40":26000
+ },
+ transparent:{
+  "Standard":27000
+ }
+};
+
+function changerType(){
+ const type=document.getElementById("type").value;
+ const epaisseur=document.getElementById("epaisseur");
+ const epBox=document.getElementById("epaisseurBox");
+ const longueur=document.getElementById("longueur");
+ const libre=document.getElementById("longueurLibre");
+ epaisseur.innerHTML="";
+
+ Object.keys(tarifs[type]).forEach(e=>{
+  const option=document.createElement("option");
+  option.value=e;
+  option.textContent=e==="Standard"?"Standard":e;
+  epaisseur.appendChild(option);
+ });
+
+ if(type==="transparent"){
+  epBox.style.display="none";
+  longueur.classList.remove("hidden");
+  libre.classList.add("hidden");
+ }else{
+  epBox.style.display="block";
+  longueur.classList.add("hidden");
+  libre.classList.remove("hidden");
+ }
+}
+
+changerType();
+
+let dernierDevis="";
+
+function calculer(){
+ const type=document.getElementById("type").value;
+ const ep=document.getElementById("epaisseur").value;
+ const longueurSelect=document.getElementById("longueur");
+ const longueurLibre=document.getElementById("longueurLibre");
+
+ const longueur=type==="transparent"
+  ? Number(longueurSelect.value)
+  : Number(longueurLibre.value);
+
+ const quantite=Number(document.getElementById("quantite").value);
+ const accessoires=Number(document.getElementById("accessoires").value)||0;
+ const tuile=document.getElementById("tuile").value;
+
+ const resultat=document.getElementById("resultat");
+
+ if(!longueur||longueur<=0||!quantite||quantite<1||
+    !Number.isInteger(quantite)||accessoires<0){
+  resultat.innerHTML="Veuillez remplir correctement tous les champs.";
+  return;
+ }
+
+ const prixMetre=tarifs[type][ep];
+ const supplement=tuile==="oui"?5000:0;
+ const prixParMetre=prixMetre+supplement;
+ const metresTotal=longueur*quantite;
+ const prixToles=metresTotal*prixParMetre;
+ const prixAccessoires=accessoires*500;
+ const total=prixToles+prixAccessoires;
+
+ const format=n=>n.toLocaleString("fr-FR")+" Ar";
+
+ const nom={
+  galva:"Galvabac en couleur",
+  aluzinc:"Aluzinc – Aluminium",
+  transparent:"Tôle transparente"
+ }[type];
+
+ dernierDevis=
+`Bonjour TSARA TOLE EUROPÉENNE,
+Je souhaite commander :
+Produit : ${nom}
+Épaisseur : ${ep}
+Longueur par tôle : ${longueur} m
+Quantité : ${quantite} tôles
+Largeur standard : 0,90 m
+Option tuile : ${tuile}
+Nombre d'accessoires : ${accessoires}
+Total estimatif : ${format(total)}
+Merci de confirmer ma commande.`;
+
+ resultat.innerHTML=`
+  <h3>RÉCAPITULATIF DE VOTRE DEVIS</h3>
+  <div class="line">Produit : <b>${nom}</b></div>
+  <div class="line">Épaisseur : ${ep}</div>
+  <div class="line">Largeur de chaque tôle : 0,90 m</div>
+  <div class="line">Longueur : ${longueur} m</div>
+  <div class="line">Quantité : ${quantite} tôles</div>
+  <div class="line">Longueur totale : ${metresTotal} mètres</div>
+  <div class="line">Prix des tôles : ${format(prixToles)}</div>
+  <div class="line">Accessoires : ${format(prixAccessoires)}</div>
+  <div class="line">Option tuile : ${tuile==="oui"?"Oui":"Non"}</div>
+  <h2>TOTAL À PAYER : ${format(total)}</h2>
+  <button class="btn" onclick="envoyerWhatsApp()">ENVOYER CE DEVIS SUR WHATSAPP</button>
+ `;
+}
+
+function envoyerWhatsApp(){
+ if(!dernierDevis)return;
+ window.open(
+  "https://wa.me/261385574790?text="+encodeURIComponent(dernierDevis),
+  "_blank"
+ );
+}
+</script>
+
+</body>
+</html>
